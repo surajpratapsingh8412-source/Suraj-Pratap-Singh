@@ -4,9 +4,9 @@
     if(n==0||n==1){
         return 1;
     }
-    int y = (n-1); 
+    int x = (n-1); 
     int z = (n-2);
-    return z +y;
+    return z +x;
 }
 
 int main() {
